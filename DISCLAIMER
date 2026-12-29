@@ -1,0 +1,10 @@
+DISCLAIMER
+
+This repository is a reference implementation for simulation and advisory
+purposes. It is not a certified security product, and no guarantee is made
+that it prevents prompt injection, data leakage, or any other attack in a
+production deployment. Real deployment requires independent security review,
+threat modeling, and compliance approval.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, under the
+Apache License 2.0.
