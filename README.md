@@ -13,12 +13,15 @@ Standalone Python implementations addressing four control problems for generativ
 - `controllable_ai_prod.py` -- practical neuro-symbolic and physics-grounding engine (v3)
   - O(1) indexing, undo-log differential rollback, differential invariant checks
   - JSON persistence, SHA-256 audit log, interactive CLI (`--cli`), benchmark (`--bench`)
+- `llm_control_plane_server.py` -- HTTP API gateway version: external `policy.json` with hot reload, HMAC-signed approval tokens, persistent audit log with chain verification, admin-key authentication, `--self-test` end-to-end mode
+- `policy.json` -- example external policy
 - `controllable_ai.py` -- continuous-value physics engine and proof-tree prototype (v2)
 
 ## Quick start
 
 ```bash
 python3 llm_control_plane.py
+python3 llm_control_plane_server.py --self-test
 python3 controllable_ai_prod.py --bench
 python3 controllable_ai.py
 ```
