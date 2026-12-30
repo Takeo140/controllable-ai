@@ -14,6 +14,7 @@ Standalone Python implementations addressing four control problems for generativ
   - O(1) indexing, undo-log differential rollback, differential invariant checks
   - JSON persistence, SHA-256 audit log, interactive CLI (`--cli`), benchmark (`--bench`)
 - `llm_control_plane_server.py` -- HTTP API gateway version: external `policy.json` with hot reload, HMAC-signed approval tokens, persistent audit log with chain verification, admin-key authentication, `--self-test` end-to-end mode
+- `llm_control_plane_v2.py` -- enhanced control plane: cumulative risk budget against split attacks, counterfactual repair hints, what-if shadow policy replay
 - `llm_gateway_client.py` -- minimal client to insert around existing LLM calls (external data, tool execution, final response)
 - `policy.json` -- example external policy
 - `controllable_ai.py` -- continuous-value physics engine and proof-tree prototype (v2)
